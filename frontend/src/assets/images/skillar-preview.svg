@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="skGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#172554" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#skGrad)" />
+  <circle cx="400" cy="180" r="76" fill="#6366f1" opacity="0.22" />
+  <circle cx="400" cy="180" r="48" fill="#8b5cf6" opacity="0.35" />
+  <text x="400" y="192" text-anchor="middle" fill="#ffffff" font-family="Poppins, sans-serif" font-size="34" font-weight="700">AI</text>
+  <rect x="170" y="285" width="460" height="16" rx="8" fill="#334155" />
+  <rect x="230" y="318" width="340" height="14" rx="7" fill="#475569" />
+  <text x="400" y="385" text-anchor="middle" fill="#ddd6fe" font-family="Poppins, sans-serif" font-size="22" font-weight="600">Skillar.ai — AI Learning Platform</text>
+</svg>

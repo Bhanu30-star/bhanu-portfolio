@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="btGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#312e81" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#btGrad)" />
+  <rect x="60" y="55" width="680" height="340" rx="18" fill="#0f172a" stroke="#4f46e5" stroke-opacity="0.45" stroke-width="2" />
+  <rect x="90" y="90" width="180" height="22" rx="6" fill="#3b82f6" opacity="0.85" />
+  <rect x="90" y="135" width="620" height="14" rx="4" fill="#334155" />
+  <rect x="90" y="165" width="460" height="14" rx="4" fill="#334155" />
+  <rect x="90" y="215" width="190" height="130" rx="12" fill="#1e293b" stroke="#6366f1" stroke-opacity="0.35" />
+  <rect x="305" y="215" width="190" height="130" rx="12" fill="#1e293b" stroke="#6366f1" stroke-opacity="0.35" />
+  <rect x="520" y="215" width="190" height="130" rx="12" fill="#1e293b" stroke="#6366f1" stroke-opacity="0.35" />
+  <text x="400" y="380" text-anchor="middle" fill="#c7d2fe" font-family="Poppins, sans-serif" font-size="22" font-weight="600">BTHawk — Business Management Platform</text>
+</svg>
